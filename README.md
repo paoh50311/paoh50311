@@ -1,6 +1,5 @@
-ကားကအဝ်ႏမင်္ဂလာပႏဒျာႏသြ## Hi there 👋
-ဖော်လိုဖေႏပါခွေသွဥ်းအကောင့်ယိုနေားသြ ခွေသွဥ်းအီႏမာလွေꩻဖေႏဆော့ဝဲတသာတဲင်တွော့ ခွေသွဥ်းအီႏဒင်ႏလွေꩻဖေႏယိုကိုသြ
-<!--
+##(Pa'O Android Apps, Smart ID, Thai-PaO Hi there 👋
+<Smart ID, PaO Calendar, Thai-PaO Translator!--
 **paoh50311/paoh50311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
